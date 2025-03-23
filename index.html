@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header as a Sticker (outside the content-wrapper) -->
+  <header class="fixed-header">
+    <div class="header-container">
+      <div class="logo">
+        <h1 id="name">Portfolio</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Content Wrapper: Leaves 5% margin on all sides with slight transparency -->
+  <div class="content-wrapper">
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <h2 class="hero-title">Muhammad Fahim</h2>
+            <p class="hero-subtitle">Automation Engineer | Innovator | Problem Solver</p>
+            <p class="hero-intro">Hi! I'm an automation engineer with over 9 years of experience in designing, implementing, and executing automation strategies to ensure high-quality products.</p>
+            <div class="buttons-container">
+                <a href="resume.pdf" class="download-btn" download="resume.pdf">Download Resume (PDF)</a>
+                <a href="resume.docx" class="download-btn" download="resume.docx">Download Resume (DOCX)</a>
+            </div>
+          </div>
+          <div class="my_picture"> 
+            <img src="image/my_picture.jpg" alt="Muhammad Fahim" class="hero-image" />
+          </div>
+          
+        </div>
+      </section>>
+
+    <!-- Main Content Sections -->
+    <main>
+      <section id="about" class="content-section reveal">
+        <div class="section-container">
+          <h2>About Me</h2>
+          <p id="summary"></p>
+        </div>
+      </section>
+
+      <section id="skills" class="content-section reveal">
+        <div class="section-container">
+          <h2>Skills &amp; Toolset</h2>
+          <ul id="skills-list" class="tag-list"></ul>
+        </div>
+      </section>
+
+      <section id="experience" class="content-section reveal">
+        <div class="section-container">
+          <h2>Experience</h2>
+          <div id="experience-container"></div>
+        </div>
+      </section>
+
+      <section id="education" class="content-section reveal">
+        <div class="section-container">
+          <h2>Education</h2>
+          <div id="education-container"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Muhammad Fahim. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

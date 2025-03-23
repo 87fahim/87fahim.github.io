@@ -1,0 +1,124 @@
+{
+  "name": "Muhammad Fahim",
+  "contact": {
+    "phone": "phone number",
+    "email": "email@example.com",
+    "location": "city, state",
+    "citizenship": "US"
+  },
+  "summary": "Automation Engineer with over 9 years of experience in designing, implementing, and executing both automation and manual test strategies to ensure high-quality products.",
+  "skills": [
+    "Selenium (Java/Python)",
+    "HP ALM",
+    "SDLC/STLC",
+    "SoapUI/Postman",
+    "TFS",
+    "Agile - Scrum",
+    "Oracle / MS SQL",
+    "Jira",
+    "Waterfall",
+    "Jenkins",
+    "MS Visio",
+    "QTest",
+    "REST",
+    "HTML, CSS, JS",
+    "Unix / Linux",
+    "Regex, XML, JSON",
+    "LAN",
+    "WAN",
+    "MS Office, Text Edit",
+    "IPv4/IPv6",
+    "VPN",
+    "GITHUB/VCS",
+    "Firewall",
+    "Access Control"
+  ],
+  "experiences": [
+    {
+      "position": "Automation Engineer",
+      "company": "Bank of American, Dallas, TX",
+      "duration": "Jun 2024 – Present",
+      "responsibilities": [
+        "Collaborates with developers to identify, update, and monitor defects.",
+        "Participates in grooming sessions and establishes acceptance criteria.",
+        "Generates JIRA tasks for issues discovered during testing.",
+        "Provides detailed status updates on executed test cases.",
+        "Develops and executes various testing scenarios, including automated tests using Selenium with Python.",
+        "Works in an Agile environment with Jenkins for continuous integration."
+      ],
+      "environment": "Python, Selenium, VCS, Jenkins, Agile, SQL, RESTFUL API, SOAP Web Service."
+    },
+    {
+      "position": "Full time Student",
+      "company": "University of Texas Dallas",
+      "duration": "Aug 2023 – May 2024",
+      "responsibilities": [
+        "Completed a comprehensive program focusing on software testing, verification, validation, and quality assurance.",
+        "Studied requirement engineering, database systems, computer and network security, operating systems, and project management."
+      ]
+    },
+    {
+      "position": "Automation Engineer",
+      "company": "Bank of American, Dallas, TX",
+      "duration": "Nov 2021 – Aug 2023",
+      "responsibilities": [
+        "Collaborated with developers to create, update, and track defects.",
+        "Designed and executed both manual and automated testing scenarios using Selenium with Python.",
+        "Maintained Selenium-Python automation code in version control.",
+        "Operated within an Agile framework with Jenkins for continuous integration."
+      ],
+      "environment": "Python, Selenium, VCS, Jenkins, Agile, SQL, RESTFUL API, SOAP Web Service."
+    },
+    {
+      "position": "Automation Engineer",
+      "company": "Texas Capital Bank, Dallas, TX",
+      "duration": "June 2018 – Nov 2021",
+      "responsibilities": [
+        "Defined acceptance criteria in collaboration with the business team.",
+        "Designed and executed positive, negative, and data validation tests.",
+        "Performed SQL queries for data validation and automated tests using Java and Selenium.",
+        "Implemented continuous integration using Jenkins."
+      ],
+      "environment": "Java, Selenium, TestNG, Extent Reports, Eclipse, Oracle, Maven, JIRA, SoapUI, Jenkins, Agile."
+    },
+    {
+      "position": "QA Automation Tester",
+      "company": "Jet Blue, Long Island City, NY",
+      "duration": "February 2016 - May 2018",
+      "responsibilities": [
+        "Collaborated with developers to create comprehensive test plans.",
+        "Developed automated tests using Java/Selenium and performed cross-browser compatibility testing.",
+        "Executed manual tests and documented outcomes for various testing types."
+      ],
+      "environment": "HP ALM, MS SQL, Java/Selenium, JSON, XML, SoapUI, Postman, Junit, TestNG, Cucumber."
+    },
+    {
+      "position": "QA Automation Tester",
+      "company": "Capital One, Richmond, VA",
+      "duration": "March 2013 – January 2016",
+      "responsibilities": [
+        "Analyzed requirements to develop test plans and scripts.",
+        "Performed testing using Selenium WebDriver and various tools for API and web service validation.",
+        "Maintained automated regression test cases and collaborated to resolve defects."
+      ],
+      "environment": "Java, Selenium WebDriver, SQL, SoapUI, Junit, JSON."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Texas Dallas",
+      "program": "Software Engineering",
+      "duration": "Aug 2023 – May 2024",
+      "note": "Expected Graduation: May 2025"
+    },
+    {
+      "institution": "Google",
+      "certificate": "Cybersecurity Certificate",
+      "date": "May 2024"
+    },
+    {
+      "institution": "CCNA Certified",
+      "date": "March 2021"
+    }
+  ]
+}
