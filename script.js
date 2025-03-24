@@ -1,90 +1,83 @@
-fetch('resume.json')
-  .then(response => response.json())
-  .then(data => {
-    // Header Name (if needed, override h1 in header)
-    // document.getElementById('name').textContent = data.name;
+document.addEventListener("DOMContentLoaded", function() {
+  fetch('./data.json')
+    .then(response => response.json())
+    .then(data => {
+      // Set personal information
+      document.getElementById('name').textContent = data.personalInfo.name;
+      document.getElementById('contact').textContent = `${data.personalInfo.email} | ${data.personalInfo.phone} | ${data.personalInfo.city}, ${data.personalInfo.state} | ${data.personalInfo.citizenship}`;
+      document.getElementById('summary').textContent = data.summary;
 
-    // About Section
-    document.getElementById('summary').textContent = data.summary;
+      // Populate skills
+      const skillsList = document.getElementById('skills-list');
+      data.skills.forEach(skill => {
+        const li = document.createElement('li');
+        li.textContent = skill;
+        skillsList.appendChild(li);
+      });
 
-    // Skills Section
-    const skillsList = document.getElementById('skills-list');
-    data.skills.forEach(skill => {
-      const li = document.createElement('li');
-      li.textContent = skill;
-      skillsList.appendChild(li);
-    });
+      // Populate work experience
+      const experienceList = document.getElementById('experience-list');
+      data.workExperience.forEach(exp => {
+        const expDiv = document.createElement('div');
+        expDiv.classList.add('experience-item');
+        const header = document.createElement('h3');
+        header.textContent = `${exp.position} at ${exp.company} (${exp.duration})`;
+        expDiv.appendChild(header);
 
-    // Experience Section
-    const expContainer = document.getElementById('experience-container');
-    data.experiences.forEach(exp => {
-      const div = document.createElement('div');
-      div.classList.add('experience-item');
+        if(exp.responsibilities) {
+          const ul = document.createElement('ul');
+          exp.responsibilities.forEach(resp => {
+            const li = document.createElement('li');
+            li.textContent = resp;
+            ul.appendChild(li);
+          });
+          expDiv.appendChild(ul);
+        } else if(exp.details) {
+          const p = document.createElement('p');
+          p.textContent = exp.details;
+          expDiv.appendChild(p);
+        }
+        experienceList.appendChild(expDiv);
+      });
 
-      const title = document.createElement('h3');
-      title.textContent = `${exp.position} @ ${exp.company} (${exp.duration})`;
-      div.appendChild(title);
+      // Populate education
+      const educationList = document.getElementById('education-list');
+      data.education.forEach(edu => {
+        const eduDiv = document.createElement('div');
+        eduDiv.classList.add('education-item');
+        const header = document.createElement('h3');
+        header.textContent = edu.institution;
+        eduDiv.appendChild(header);
+        if(edu.degree) {
+          const pDegree = document.createElement('p');
+          pDegree.textContent = edu.degree;
+          eduDiv.appendChild(pDegree);
+        }
+        if(edu.certificate) {
+          const pCert = document.createElement('p');
+          pCert.textContent = edu.certificate;
+          eduDiv.appendChild(pCert);
+        }
+        if(edu.graduation) {
+          const pGrad = document.createElement('p');
+          pGrad.textContent = `Expected Graduation: ${edu.graduation}`;
+          eduDiv.appendChild(pGrad);
+        }
+        if(edu.date) {
+          const pDate = document.createElement('p');
+          pDate.textContent = edu.date;
+          eduDiv.appendChild(pDate);
+        }
+        educationList.appendChild(eduDiv);
+      });
 
-      if (exp.responsibilities && exp.responsibilities.length > 0) {
-        const ul = document.createElement('ul');
-        exp.responsibilities.forEach(resp => {
-          const li = document.createElement('li');
-          li.textContent = resp;
-          ul.appendChild(li);
-        });
-        div.appendChild(ul);
-      }
-
-      if (exp.environment) {
-        const env = document.createElement('p');
-        env.innerHTML = `<strong>Environment:</strong> ${exp.environment}`;
-        div.appendChild(env);
-      }
-
-      expContainer.appendChild(div);
-    });
-
-    // Education Section
-    const eduContainer = document.getElementById('education-container');
-    data.education.forEach(edu => {
-      const div = document.createElement('div');
-      div.classList.add('education-item');
-
-      const title = document.createElement('h3');
-      if (edu.program) {
-        title.textContent = `${edu.institution} - ${edu.program}`;
-      } else if (edu.certificate) {
-        title.textContent = `${edu.institution} - ${edu.certificate}`;
-      } else {
-        title.textContent = edu.institution;
-      }
-      div.appendChild(title);
-
-      if (edu.duration) {
-        const duration = document.createElement('p');
-        duration.innerHTML = `<strong>Duration:</strong> ${edu.duration}`;
-        div.appendChild(duration);
-      }
-      if (edu.note) {
-        const note = document.createElement('p');
-        note.innerHTML = `<strong>Note:</strong> ${edu.note}`;
-        div.appendChild(note);
-      }
-      if (edu.date && !edu.duration) {
-        const date = document.createElement('p');
-        date.innerHTML = `<strong>Date:</strong> ${edu.date}`;
-        div.appendChild(date);
-      }
-
-      eduContainer.appendChild(div);
-    });
-
-    // Add 'visible' class to content sections
-    const contentSections = document.querySelectorAll('.content-section');
-    contentSections.forEach(section => {
-      section.classList.add('visible');
-    });
-  })
-  .catch(error => {
-    console.error('Error fetching resume data:', error);
-  });
+      // Set up download buttons
+      document.getElementById('download-doc').addEventListener('click', function() {
+        window.location.href = data.downloadLinks.doc;
+      });
+      document.getElementById('download-pdf').addEventListener('click', function() {
+        window.location.href = data.downloadLinks.pdf;
+      });
+    })
+    .catch(error => console.error('Error loading JSON data:', error));
+});
