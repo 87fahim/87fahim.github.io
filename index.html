@@ -3,52 +3,126 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Muhammad Fahim Portfolio</title>
+  <meta name="description" content="Portfolio of Muhammad Fahim — Software Testing and Test Automation.">
+  <title>Muhammad Fahim · Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
-  <nav>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#download">Download</a></li>
-    </ul>
-  </nav>
+  <div class="page-noise" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="background-container"> 
-    <img src="image/my_picture2.jpg" alt="Image Description" class="image">
-    <div class="black"></div>
-    <div class="overlay"></div>
-  </div>
-
-  <div class="contents">
-    <div class="introduction">
-        <h1 class="my-name">Muhammad Fahim</h1>
-        <p> Email: test at gmail dot com</p>
-        <p>Phone: 123-456-7890</p> 
-        <p>Work Status: Authorized to work in the USA</p> 
-        
-        <p class="my-intro">Holding a Bachelor's degree in Software Engineering and boasting over nine years of experience in software testing and automation. 
-          <br><br>I have consistently excelled in designing, implementing, performing, and promoting both automation 
-          and manual test strategies. This comprehensive expertise has enabled me to ensure that software products not 
-          only meet stringent quality standards but are also deployed in a timely manner.</p>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="M. Fahim — home">M. Fahim</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#download">Resume</a></li>
+        </ul>
+      </nav>
     </div>
-    
-    <div class="buttons-contianer">
-      <p>Download Resume</p>
-      <div class="buttons">
-        <button class="docx"><i class="fa fa-download"></i> Resume (DOCX)</button>
-        <button class="pdf"><i class="fa fa-download"></i> Resume (PDF)</button>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker" id="hero-title"></p>
+          <h1 class="hero-name" id="name"></h1>
+          <p class="hero-contact" id="contact"></p>
+          <p class="hero-summary" id="summary-hero"></p>
+          <div class="hero-actions" id="hero-social"></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img id="hero-photo" class="hero-photo" alt="" width="260" height="260" hidden decoding="async">
+            <div id="hero-photo-fallback" class="hero-photo-fallback" aria-hidden="true"></div>
+          </div>
+        </div>
       </div>
-      
-    </div>
+      <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    </section>
 
-  </div>
-  
+    <section id="about" class="section section-about">
+      <div class="section-inner">
+        <header class="section-head reveal-child">
+          <p class="section-eyebrow">Introduction</p>
+          <h2 class="section-title">About</h2>
+        </header>
+        <p class="section-lead reveal-child" id="summary"></p>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-skills">
+      <div class="section-inner">
+        <header class="section-head reveal-child">
+          <p class="section-eyebrow">Toolkit</p>
+          <h2 class="section-title">Skills</h2>
+        </header>
+        <div class="skills-panel reveal-child" id="skills-root"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-experience">
+      <div class="section-inner">
+        <header class="section-head reveal-child">
+          <p class="section-eyebrow">Career</p>
+          <h2 class="section-title">Experience</h2>
+        </header>
+        <div class="experience-toolbar reveal-child">
+          <p class="section-hint experience-hint">Click a role to expand or collapse details.</p>
+          <div class="experience-bulk-actions" role="group" aria-label="Expand or collapse all roles">
+            <button type="button" class="exp-bulk-btn" id="experience-expand-all">Expand all</button>
+            <button type="button" class="exp-bulk-btn" id="experience-collapse-all">Collapse all</button>
+          </div>
+        </div>
+        <div class="experience-stack" id="experience-list"></div>
+      </div>
+    </section>
+
+    <section id="education" class="section section-education">
+      <div class="section-inner">
+        <header class="section-head reveal-child">
+          <p class="section-eyebrow">Credentials</p>
+          <h2 class="section-title">Education &amp; certifications</h2>
+        </header>
+        <div class="education-grid" id="education-list"></div>
+      </div>
+    </section>
+
+    <section id="download" class="section section-download">
+      <div class="section-inner section-inner--narrow">
+        <header class="section-head section-head--center reveal-child">
+          <p class="section-eyebrow">Documents</p>
+          <h2 class="section-title">Resume</h2>
+        </header>
+        <p class="section-lead reveal-child">Download a copy for your records.</p>
+        <div class="download-actions reveal-child">
+          <button type="button" class="btn btn-primary" id="download-doc">
+            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Word (.docx)
+          </button>
+          <button type="button" class="btn btn-secondary" id="download-pdf">
+            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            PDF
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>

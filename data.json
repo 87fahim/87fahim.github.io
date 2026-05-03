@@ -1,45 +1,84 @@
 {
+  "heroImage": "image/my_picture2.jpg",
+  "social": {
+    "linkedin": "",
+    "github": "https://github.com/87fahim"
+  },
   "personalInfo": {
     "name": "Muhammad Fahim",
-    "phone": "Your Phone Number",
-    "email": "your.email@example.com",
-    "city": "City",
-    "state": "State",
+    "phone": "757-776-2587",
+    "email": "qa.fahim001@gmail.com",
+    "city": "Plano",
+    "state": "TX",
     "citizenship": "US Citizen"
   },
-  "title": "Automation Engineer",
-  "summary": "Holding a Bachelor's degree in Software Engineering and boasting over nine years of experience, I have consistently excelled in designing, implementing, performing, and promoting both automation and manual test strategies. This comprehensive expertise has enabled me to ensure that software products not only meet stringent quality standards but are also deployed in a timely manner.",
-  "skills": [
-    "Selenium (Java/Python)",
-    "HP ALM",
-    "SDLC / STLC",
-    "SoapUI / Postman",
-    "TFS",
-    "Agile - Scrum",
-    "Oracle / MS SQL",
-    "Jira",
-    "Waterfall",
-    "Jenkins",
-    "MS Visio",
-    "QTest",
-    "REST",
-    "HTML, CSS, JS",
-    "Unix / Linux",
-    "Regex, XML, JSON",
-    "LAN",
-    "WAN",
-    "MS Office",
-    "Text Edit",
-    "IPv4/IPv6",
-    "VPN",
-    "GITHUB/VCS",
-    "Firewall",
-    "Access Control"
+  "title": "Senior QA Automation Engineer / Test Lead",
+  "summary": "Senior QA Automation Engineer and Test Lead with 8+ years of experience in enterprise banking systems. Expert in Playwright (TypeScript), Selenium, and CI/CD. Led AI-driven automation using Copilot and Playwright MCP, improving efficiency by roughly 80%. Experienced in AI chatbot testing, including hallucination detection, prompt injection, and model validation.",
+  "skillGroups": [
+    {
+      "title": "Automation",
+      "items": [
+        "Playwright (TypeScript)",
+        "Playwright MCP",
+        "Selenium WebDriver (Java/Python)",
+        "Selenium (Java/Python)",
+        "Test Automation Framework Design",
+        "Parallel Execution"
+      ]
+    },
+    {
+      "title": "CI/CD & AI",
+      "items": ["Git", "GitHub / VCS", "Bitbucket", "Copilot", "Jenkins"]
+    },
+    {
+      "title": "ALM",
+      "items": ["Jira", "Octane", "HP ALM", "qTest", "TFS", "MS Visio"]
+    },
+    {
+      "title": "APIs",
+      "items": [
+        "Postman",
+        "SoapUI",
+        "REST APIs",
+        "REST",
+        "JSON",
+        "XML",
+        "Regex, XML, JSON"
+      ]
+    },
+    {
+      "title": "Data",
+      "items": ["Oracle", "MySQL", "Oracle / MS SQL", "ETL / Data Testing"]
+    },
+    {
+      "title": "AI / LLM",
+      "items": [
+        "AI Chatbot Testing",
+        "Hallucination Detection",
+        "Prompt Injection Testing",
+        "Adversarial Testing",
+        "Fact Validation",
+        "Bias & Fairness Testing",
+        "LLM Evaluation"
+      ]
+    },
+    {
+      "title": "Methods",
+      "items": ["SDLC / STLC", "Agile — Scrum", "Waterfall"]
+    },
+    {
+      "title": "Web & OS",
+      "items": ["HTML, CSS, JS", "Unix / Linux", "MS Office", "Text Edit"]
+    },
+    {
+      "title": "Network",
+      "items": ["LAN", "WAN", "IPv4/IPv6", "VPN", "Firewall", "Access Control"]
+    }
   ],
   "education": [
     {
-      "institution": "UTD, Richardson, TX",
-      "degree": "Software Engineering",
+      "institution": "University of Texas at Dallas (UTD)",
+      "degree": "Bachelor's degree in Software Engineering",
       "graduation": "May 2025"
     },
     {
@@ -54,36 +93,34 @@
   ],
   "workExperience": [
     {
-      "company": "Bank of American, Dallas, TX",
-      "position": "Automation Engineer",
+      "company": "Bank of America, Plano, TX",
+      "position": "Senior QA Automation Engineer / Test Lead (Programmer V)",
       "duration": "Jun 2024 – Present",
       "responsibilities": [
-        "Collaborates with developers to identify, update, and monitor defects.",
-        "Participates in grooming sessions and establishes acceptance criteria with the business team.",
-        "Generates JIRA tasks for issues discovered during testing.",
-        "Delivers key documentation including Test Plan, Test Cases, Risk Analysis Report, and Requirement Traceability Matrix.",
-        "Develops and executes various testing scenarios covering positive, negative, and data validation cases.",
-        "Automates test cases using Selenium integrated with Python.",
-        "Works in an Agile environment leveraging Jenkins for continuous integration."
+        "Designed and implemented a scalable automation framework using Playwright (TypeScript) with reusable components and parallel execution.",
+        "Led enterprise migration from Selenium (Python/Java) to Playwright, improving reliability and execution speed.",
+        "Integrated automation into Jenkins CI/CD pipelines for continuous testing and faster feedback.",
+        "Pioneered AI-driven automation using Copilot and Playwright MCP, enabling auto-generation, execution, and self-healing test workflows (roughly 80% efficiency gain).",
+        "Led QA for AI chatbot systems: hallucination detection, prompt injection, adversarial, and multi-turn validation to improve model accuracy.",
+        "Acted as QA SPOC, mentoring engineers and driving automation best practices across teams."
       ]
     },
     {
-      "company": "University of Texas Dallas",
-      "position": "Full time Student",
+      "company": "University of Texas at Dallas",
+      "position": "Full-time Student",
       "duration": "Aug 2023 – May 2024",
-      "details": "Completed a comprehensive program focusing on software testing, verification, and quality assurance, including courses in database systems, network security, operating systems, and AI."
+      "details": "Pursuing a bachelor's degree in Software Engineering."
     },
     {
-      "company": "Bank of American, Dallas, TX",
+      "company": "Bank of America, Dallas, TX",
       "position": "Automation Engineer",
       "duration": "Nov 2021 – Aug 2023",
       "responsibilities": [
-        "Collaborated with developers to create, update, and track defects.",
-        "Participated in story grooming sessions and defined acceptance criteria.",
-        "Created JIRA tasks for defects identified during testing.",
-        "Provided status reports on executed test cases.",
-        "Automated test cases using Selenium with Python.",
-        "Maintained automation code and resources in version control."
+        "Developed Selenium (Python) automation scripts for regression testing.",
+        "Executed functional, regression, and integration testing for enterprise banking applications.",
+        "Designed test cases, scenarios, and RTMs based on business requirements.",
+        "Performed backend data validation using SQL (Oracle/MySQL) and validated REST APIs (Postman, JSON/XML).",
+        "Supported CI/CD test execution in Jenkins and collaborated with developers on defects in an Agile environment."
       ]
     },
     {
@@ -91,39 +128,30 @@
       "position": "Automation Engineer",
       "duration": "June 2018 – Nov 2021",
       "responsibilities": [
-        "Collaborated in defining test deliverables and acceptance criteria.",
-        "Designed and executed various testing scenarios including manual and automated tests.",
-        "Conducted SQL querying for data validation and automated tests using Selenium.",
-        "Utilized Jenkins for continuous integration and Maven for dependency management.",
-        "Worked with SoapUI for backend web service testing."
+        "Led design and implementation of a Selenium-Java automation framework using TestNG and Cucumber.",
+        "Drove automation of critical banking workflows, reducing manual effort and improving release quality.",
+        "Integrated automation into Jenkins CI/CD for continuous regression and faster feedback.",
+        "Implemented cross-browser testing using Selenium Grid; managed builds with Maven.",
+        "Performed API automation and backend validation (REST/SOAP, SQL — Oracle).",
+        "Owned the automation codebase in GitHub with best practices and maintainability.",
+        "Partnered with development teams for defect triage, root cause analysis, and validation."
       ]
     },
     {
-      "company": "Jet Blue, Long Island City, NY",
+      "company": "JetBlue, Long Island City, NY",
       "position": "QA Automation Tester",
       "duration": "February 2016 – May 2018",
       "responsibilities": [
-        "Developed manual and automated test cases for web-based and client-server applications.",
-        "Used Java/Selenium along with JUnit, TestNG, and Cucumber for test automation.",
-        "Implemented continuous integration with Jenkins.",
-        "Performed cross-browser compatibility testing."
-      ]
-    },
-    {
-      "company": "Capital One, Richmond, VA",
-      "position": "QA Automation Tester",
-      "duration": "March 2013 – January 2016",
-      "responsibilities": [
-        "Developed test plans and test scripts based on business requirements.",
-        "Tested applications using Selenium RC and WebDriver.",
-        "Performed web service API testing using SOAP UI.",
-        "Conducted load and performance testing using Apache JMeter.",
-        "Maintained automated regression test cases using Java and JUnit."
+        "Developed and maintained a Selenium-Java automation framework for UI and regression testing.",
+        "Enabled CI/CD automation execution via Jenkins to improve release efficiency.",
+        "Automated API validation (REST/SOAP) and performed backend data verification (SQL).",
+        "Increased automation coverage and supported scalable test execution across releases.",
+        "Collaborated with cross-functional teams on quality across UI, API, and data layers."
       ]
     }
   ],
   "downloadLinks": {
-    "doc": "Muhammad Fahim.docx",
+    "doc": "Muhammad Fahim Updated.docx",
     "pdf": "Muhammad Fahim.pdf"
   }
 }
